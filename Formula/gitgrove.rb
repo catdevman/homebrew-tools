@@ -5,21 +5,21 @@
 class Gitgrove < Formula
   desc "Task-scoped git worktree workspaces for AI coding tools"
   homepage "https://github.com/catdevman/gitgrove"
-  version "0.8.1"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/catdevman/gitgrove/releases/download/v0.8.1/gitgrove_darwin_amd64.tar.gz"
-      sha256 "68e3c70f8d6b158ff1e6d1e9e8da56109cd954e2fb1744fc8e28f76b14171dcf"
+      url "https://github.com/catdevman/gitgrove/releases/download/v0.9.0/gitgrove_darwin_amd64.tar.gz"
+      sha256 "cd6c918b12f990f710ed873c2c33b175d1c51b415418b9a162f35a728e15c3df"
 
       define_method(:install) do
         bin.install "gitgrove"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/catdevman/gitgrove/releases/download/v0.8.1/gitgrove_darwin_arm64.tar.gz"
-      sha256 "a48b4a3d283dcd85e816436dda44c1a5aac94ae21639b419feaf88c38328e62c"
+      url "https://github.com/catdevman/gitgrove/releases/download/v0.9.0/gitgrove_darwin_arm64.tar.gz"
+      sha256 "0e692307874e8af9be22621b09a89f01e101416ec5473970a870a25a4ca8b23c"
 
       define_method(:install) do
         bin.install "gitgrove"
@@ -29,15 +29,15 @@ class Gitgrove < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/catdevman/gitgrove/releases/download/v0.8.1/gitgrove_linux_amd64.tar.gz"
-      sha256 "90ac369a4458fb5c1fa9397ab38ac48b4a71bcc789e6ba5a025be08a49e4e4b0"
+      url "https://github.com/catdevman/gitgrove/releases/download/v0.9.0/gitgrove_linux_amd64.tar.gz"
+      sha256 "a8b864a55b373b3c4ba0bfb5cf82ecbed1d9b9d7eb96ddede4f90ff85a3ad423"
       define_method(:install) do
         bin.install "gitgrove"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/catdevman/gitgrove/releases/download/v0.8.1/gitgrove_linux_arm64.tar.gz"
-      sha256 "1fb0c99adb9002619cca16260d324963f221121290903c755deeddfbe6aead3b"
+      url "https://github.com/catdevman/gitgrove/releases/download/v0.9.0/gitgrove_linux_arm64.tar.gz"
+      sha256 "c14e2301e5f4bacdbb6279340e81941b55181e54929b61d978c373271204142e"
       define_method(:install) do
         bin.install "gitgrove"
       end
